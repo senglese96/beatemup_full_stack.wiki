@@ -1,15 +1,19 @@
-* `users`
-  * **username**, string,  null: false, unique: true, indexed
-  * **password_digest**, string, null: false
-  * **session_token**, string,  null: false, indexed
-  *  **email**, string, null: false
-* `events`
-  * **host_id**, integer,  null: false, indexed
-  * **event_address**, string, null: false
-  * **details**, string, null: false
-  * **title**, string, null: false
-  * **date**, date, null: false
-  * **group_id**, integer, indexed
+`users`   
+| column_name         | datatype | validations                        |  
+|---------------------|----------|------------------------------------|  
+| **username**        | string   | null: false, indexed, unique: true |  
+| **password_digest** | string   | null: false                        |  
+| **session_token**   | string   | null: false, indexed, unique: true |  
+| **email**           | string   | null: false                        |  
+
+`events`  
+| host_id       | integer | null: false, indexed |  
+| event_address | string  | null: false          |  
+| details       | string  | null: false          |  
+| title         | string  | null: false          |  
+| date          | date    | null: false          |  
+| group_id      | integer | indexed              |  
+
 * `attendances`
   * **attendee_id**, integer, null: false
   * **event_id**, integer, null: false
