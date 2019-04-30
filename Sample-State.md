@@ -45,4 +45,8 @@
   session: {  
     id: 2  
   }  
+  errors: {  
+    session: []  
+  }
+
 }  
